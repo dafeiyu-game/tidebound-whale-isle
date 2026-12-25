@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Tidebound — The Whale Isle</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<canvas id="minimap" width="300" height="224"></canvas>
+
+<div class="hud" id="stats">
+  <div class="name">Tidebound · Lv <span id="lvl">1</span></div>
+  <div id="hpbar"><div id="hpfill"></div></div>
+  <div id="xpbar"><div id="xpfill"></div></div>
+  <div id="inv"><span>◍ <span id="pearls">0</span></span><span id="gear"></span></div>
+</div>
+
+<div class="hud" id="quest">
+  <div class="qtitle" id="qtitle">Main Quest</div>
+  <div class="qtext" id="qtext">Talk to Elder Mara in Harbor Village</div>
+  <div class="qprog" id="qprog"></div>
+</div>
+
+<div class="hud" id="zone"></div>
+<div class="hud" id="toast"></div>
+<div class="hud" id="prompt"></div>
+<div class="hud" id="dialog">
+  <div class="who" id="dwho"></div>
+  <div class="line" id="dline"></div>
+  <div class="hint">Press E / tap USE to continue</div>
+</div>
+
+<div id="stick" class="touch"><div id="knob"></div></div>
+<div id="btnAtk" class="tbtn">ATK</div>
+<div id="btnUse" class="tbtn">USE</div>
+
+<div id="overlay">
+  <h1>TIDE<span>BOUND</span></h1>
+  <div class="sub">The Whale Isle is drifting away from the tide. Explore five shores, help its people, grow stronger — and wake the great whale's heart before the island sleeps forever.</div>
+  <button id="playBtn">▶&nbsp; Set Sail</button>
+  <div class="controls">Move: WASD / Arrow keys / left stick &nbsp;·&nbsp; Attack: Space / J / ATK<br>Talk &amp; interact: E / USE &nbsp;·&nbsp; Follow the golden marker</div>
+  <div class="by">A game by Dafeiyu</div>
+</div>
+
+<div id="win">
+  <h1>🐋 The Whale Wakes</h1>
+  <p id="winText">The heart beats again. Tides return, lanterns light the harbor, and the Whale Isle sails on — thanks to you.</p>
+  <button id="winBtn">Keep Exploring</button>
+</div>
+
+<script src="src/game.js"></script>
+</body>
+</html>
